@@ -1,5 +1,5 @@
 [package]
-edition = "2021"
+edition = "2024"
 name = "cameraui-rust-detector"
 version = "0.0.0"
 
@@ -7,14 +7,13 @@ version = "0.0.0"
 crate-type = ["cdylib"]
 
 [dependencies]
-image = "0.25.10"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
 libblur = "0.24.4"
-napi = { version = "3.17.0", default-features = false, features = ["napi9"] }
-napi-derive = "3.8.0"
-wide = "1.8.0"
+napi = { version = "3.18.0", default-features = false, features = ["napi9"] }
+napi-derive = "3.9.0"
 
 [build-dependencies]
-napi-build = "2.7.0"
+napi-build = "2.8.0"
 
 [profile.release]
 lto = true

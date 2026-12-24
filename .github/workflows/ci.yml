@@ -52,3 +52,6 @@ jobs:
 
       - name: Build (debug)
         run: npm run build:debug
+
+      - name: Test (cargo)
+        run: cargo test
